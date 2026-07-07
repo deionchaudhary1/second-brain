@@ -1,0 +1,28 @@
+{
+  "name": "second-brain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Graph-shaped memory vault with local semantic retrieval, exposed to Claude Code as an MCP tool.",
+  "scripts": {
+    "index": "node src/indexer.js",
+    "retrieve": "node src/retrieve.js",
+    "mcp": "node mcp-server/index.js",
+    "ui:api": "node ui/server.js",
+    "ui:dev": "vite --config ui/vite.config.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "better-sqlite3": "^12.11.1",
+    "express": "^5.2.1",
+    "gray-matter": "^4.0.3",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-force-graph-2d": "^1.29.1",
+    "sqlite-vec": "^0.1.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

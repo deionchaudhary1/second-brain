@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "second-brain": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "./mcp-server/index.js"
+      ],
+      "env": {}
+    }
+  }
+}
