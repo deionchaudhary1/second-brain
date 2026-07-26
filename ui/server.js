@@ -45,13 +45,15 @@ app.get("/api/nodes", (req, res) => {
   const db = openDb();
   try {
     const rows = db
-      .prepare("SELECT id, path, name, description, type, tags FROM nodes")
+      .prepare("SELECT id, path, name, title, date, description, type, tags FROM nodes")
       .all();
     res.json(
       rows.map((r) => ({
         id: r.id,
         path: r.path,
         name: r.name,
+        title: r.title,
+        date: r.date,
         description: r.description,
         type: r.type,
         tags: parseTags(r.tags),

@@ -1,5 +1,7 @@
 ---
 name: graph-expansion
+title: "Graph Expansion Strategy"
+date: "2026-07-06"
 description: Pulling in linked neighbor notes around vector-search seed results.
 type: concept
 tags: [retrieval, graph]

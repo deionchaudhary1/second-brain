@@ -10,7 +10,7 @@ export const EMBEDDING_DIMS = 768; // nomic-embed-text output size
 export const DB_PATH = path.join(__dirname, "..", "data", "index.db");
 
 // Schema:
-//   nodes(id, path, name, description, type, tags, content_hash, updated)
+//   nodes(id, path, name, title, date, description, type, tags, content_hash, updated)
 //   nodes_vec(rowid -> nodes.id, embedding float[768])   -- sqlite-vec virtual table
 //   edges(src, dst, type)                                -- type: 'link' | 'similarity'
 export function openDb(dbPath = DB_PATH) {
@@ -24,6 +24,8 @@ export function openDb(dbPath = DB_PATH) {
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       path TEXT UNIQUE NOT NULL,
       name TEXT NOT NULL,
+      title TEXT,
+      date TEXT,
       description TEXT,
       type TEXT,
       tags TEXT,
@@ -49,6 +51,13 @@ export function openDb(dbPath = DB_PATH) {
     CREATE INDEX IF NOT EXISTS idx_edges_src ON edges(src);
     CREATE INDEX IF NOT EXISTS idx_edges_dst ON edges(dst);
   `);
+
+  // CREATE TABLE IF NOT EXISTS is a no-op on an existing database, so columns
+  // added after a db was first created have to be backfilled explicitly.
+  const columns = new Set(db.prepare("PRAGMA table_info(nodes)").all().map((c) => c.name));
+  for (const column of ["title", "date"]) {
+    if (!columns.has(column)) db.exec(`ALTER TABLE nodes ADD COLUMN ${column} TEXT`);
+  }
 
   return db;
 }

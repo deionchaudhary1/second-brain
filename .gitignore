@@ -1,7 +1,10 @@
 node_modules/
 data/*.db
 data/*.db-*
+eval/data/
 .frugal-fable/
 dist/
 *.log
 .claude/
+.staging/
+data/transcript-manifest.json

@@ -1,5 +1,7 @@
 ---
 name: semantic-search
+title: "Semantic Search Methodology"
+date: "2026-07-06"
 description: Retrieving notes by embedding similarity instead of exact keyword match.
 type: concept
 tags: [retrieval, embeddings]

@@ -187,8 +187,9 @@ export default function App() {
         ctx.stroke();
       }
 
-      // Label
-      const label = node.name;
+      // Label — the human title when a note has one, falling back to the
+      // wikilink name for notes that predate the title backfill.
+      const label = node.title || node.name;
       const fontSize = Math.max(10 / globalScale, 3);
       ctx.font = `${fontSize}px -apple-system, sans-serif`;
       ctx.textAlign = "center";

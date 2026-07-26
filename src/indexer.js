@@ -77,6 +77,11 @@ export async function indexVault(vaultDir = DEFAULT_VAULT_DIR, dbPath = DB_PATH)
       const { data, content } = matter(raw);
       const contentHash = sha256(raw);
       const name = data.name || path.basename(filePath, path.extname(filePath));
+      // Display label only — `name` stays the wikilink resolution key.
+      const title = data.title ?? null;
+      const dateRaw = data.date ?? null;
+      const date =
+        dateRaw instanceof Date ? dateRaw.toISOString().slice(0, 10) : dateRaw;
       const description = data.description ?? null;
       const type = data.type ?? null;
       const tags = data.tags !== undefined ? JSON.stringify(data.tags) : null;
@@ -88,6 +93,8 @@ export async function indexVault(vaultDir = DEFAULT_VAULT_DIR, dbPath = DB_PATH)
       parsed.push({
         relPath,
         name,
+        title,
+        date,
         description,
         type,
         tags,
@@ -102,15 +109,18 @@ export async function indexVault(vaultDir = DEFAULT_VAULT_DIR, dbPath = DB_PATH)
 
     const selectByPath = db.prepare("SELECT id, content_hash FROM nodes WHERE path = ?");
     const insertNode = db.prepare(`
-      INSERT INTO nodes (path, name, description, type, tags, content_hash, updated)
-      VALUES (@path, @name, @description, @type, @tags, @contentHash, @updated)
+      INSERT INTO nodes (path, name, title, date, description, type, tags, content_hash, updated)
+      VALUES (@path, @name, @title, @date, @description, @type, @tags, @contentHash, @updated)
     `);
     const updateNode = db.prepare(`
       UPDATE nodes
-      SET name = @name, description = @description, type = @type, tags = @tags,
-          content_hash = @contentHash, updated = @updated
+      SET name = @name, title = @title, date = @date, description = @description,
+          type = @type, tags = @tags, updated = @updated
       WHERE path = @path
     `);
+    // content_hash is written separately, only after a successful embed, so a
+    // failed embed mid-run leaves the note marked as still needing re-embed.
+    const commitHash = db.prepare("UPDATE nodes SET content_hash = ? WHERE id = ?");
     const deleteVec = db.prepare("DELETE FROM nodes_vec WHERE node_id = ?");
     const insertVec = db.prepare("INSERT INTO nodes_vec (node_id, embedding) VALUES (?, ?)");
     const deleteOutgoingLinks = db.prepare("DELETE FROM edges WHERE src = ? AND type = 'link'");
@@ -136,20 +146,23 @@ export async function indexVault(vaultDir = DEFAULT_VAULT_DIR, dbPath = DB_PATH)
         updateNode.run({
           path: note.relPath,
           name: note.name,
+          title: note.title,
+          date: note.date,
           description: note.description,
           type: note.type,
           tags: note.tags,
-          contentHash: note.contentHash,
           updated: note.updated,
         });
       } else {
         const info = insertNode.run({
           path: note.relPath,
           name: note.name,
+          title: note.title,
+          date: note.date,
           description: note.description,
           type: note.type,
           tags: note.tags,
-          contentHash: note.contentHash,
+          contentHash: "", // pending — real hash committed after the embed succeeds
           updated: note.updated,
         });
         nodeId = Number(info.lastInsertRowid);
@@ -164,6 +177,7 @@ export async function indexVault(vaultDir = DEFAULT_VAULT_DIR, dbPath = DB_PATH)
         const vector = await embed(embedText);
         deleteVec.run(BigInt(nodeId));
         insertVec.run(BigInt(nodeId), toVecBuffer(vector));
+        commitHash.run(note.contentHash, nodeId);
         summary.embedded += 1;
       } else {
         summary.skipped += 1;

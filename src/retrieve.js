@@ -7,7 +7,7 @@ import { openDb, DB_PATH } from "./db.js";
 import { embed } from "./embed.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const VAULT_DIR = path.join(__dirname, "..", "vault");
+export const VAULT_DIR = path.join(__dirname, "..", "vault");
 
 function toVecBuffer(vector) {
   return Buffer.from(new Float32Array(vector).buffer);
@@ -24,6 +24,7 @@ function toVecBuffer(vector) {
  * @param {number} [opts.hops=2] max graph expansion depth from seeds
  * @param {number} [opts.tokenBudget=2000] approximate token budget for returned content
  * @param {string} [opts.dbPath] path to the sqlite db
+ * @param {string} [opts.vaultDir] vault the db was indexed from; must match `dbPath`
  * @returns {Promise<{query: string, nodes: object[]}>}
  */
 export async function retrieve(query, opts = {}) {
@@ -32,6 +33,7 @@ export async function retrieve(query, opts = {}) {
     hops = 2,
     tokenBudget = 2000,
     dbPath = DB_PATH,
+    vaultDir = VAULT_DIR,
   } = opts;
 
   const db = openDb(dbPath);
@@ -103,7 +105,7 @@ export async function retrieve(query, opts = {}) {
 
     // Fetch node metadata.
     const getNode = db.prepare(
-      "SELECT id, path, name, description, type FROM nodes WHERE id = ?"
+      "SELECT id, path, name, title, date, description, type FROM nodes WHERE id = ?"
     );
 
     // Step 4/5: trim to token budget, reading content from disk as we go.
@@ -117,12 +119,19 @@ export async function retrieve(query, opts = {}) {
 
       let content = "";
       try {
-        const filePath = path.join(VAULT_DIR, row.path);
+        const filePath = path.join(vaultDir, row.path);
         const raw = fs.readFileSync(filePath, "utf8");
         const { content: body } = matter(raw);
         content = body.trim();
-      } catch {
-        content = "";
+      } catch (err) {
+        // A node in the db with no file on disk almost always means dbPath and
+        // vaultDir are out of sync. Returning it silently as empty content would
+        // burn a result slot and look like a retrieval miss, so say so loudly.
+        // stderr, not stdout — the MCP server reserves stdout for the protocol.
+        console.error(
+          `retrieve: could not read "${row.path}" under ${vaultDir} (${err.message}); ` +
+            `returning it with empty content. Is the index stale or pointed at another vault?`
+        );
       }
 
       const tokenEstimate = Math.ceil(content.length / 4);
@@ -137,6 +146,8 @@ export async function retrieve(query, opts = {}) {
         id: row.id,
         path: row.path,
         name: row.name,
+        title: row.title,
+        date: row.date,
         description: row.description,
         type: row.type,
         hopDistance: hopDistance.get(nodeId),

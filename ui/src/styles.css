@@ -162,6 +162,20 @@ body,
   margin-bottom: 10px;
 }
 
+/* Sits beside the type badge; outlined rather than filled so the type stays
+   the dominant chip and the date reads as secondary metadata. */
+.side-panel .date-badge {
+  display: inline-block;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  margin-bottom: 10px;
+  margin-left: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
 .side-panel .field-label {
   font-size: 11px;
   text-transform: uppercase;

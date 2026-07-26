@@ -1,0 +1,2012 @@
+{
+  "generator": {
+    "seed": 20260725,
+    "config": {
+      "seed": 20260725,
+      "notesPerTopic": 15,
+      "conceptBearingPerTopic": 8,
+      "mentionsPerConcept": [
+        4,
+        7
+      ],
+      "linksPerNote": [
+        3,
+        5
+      ],
+      "crossTopicLinkRate": 0.12,
+      "fillerSentencesConceptNote": [
+        4,
+        6
+      ],
+      "fillerSentencesDistractorNote": [
+        13,
+        16
+      ]
+    }
+  },
+  "stats": {
+    "notes": 300,
+    "topics": 20,
+    "queries": 120,
+    "meanWordsPerNote": 269,
+    "distractorNotes": 140,
+    "meanRelevantPerQuery": 5.46
+  },
+  "cases": [
+    {
+      "id": "distributed-systems::0",
+      "topic": "distributed-systems",
+      "concept": {
+        "mechanism": "leader election",
+        "object": "a cluster split by a network partition"
+      },
+      "query": "is there prior thinking here on leader election where a cluster split by a network partition is the problem?",
+      "relevant_paths": [
+        "distributed-systems/distributed-systems-01.md",
+        "distributed-systems/distributed-systems-02.md",
+        "distributed-systems/distributed-systems-03.md",
+        "distributed-systems/distributed-systems-07.md",
+        "distributed-systems/distributed-systems-11.md",
+        "distributed-systems/distributed-systems-13.md"
+      ]
+    },
+    {
+      "id": "distributed-systems::1",
+      "topic": "distributed-systems",
+      "concept": {
+        "mechanism": "read-repair",
+        "object": "replicas that have drifted out of sync"
+      },
+      "query": "read-repair: what did we conclude about replicas that have drifted out of sync?",
+      "relevant_paths": [
+        "distributed-systems/distributed-systems-02.md",
+        "distributed-systems/distributed-systems-03.md",
+        "distributed-systems/distributed-systems-13.md",
+        "distributed-systems/distributed-systems-14.md"
+      ]
+    },
+    {
+      "id": "distributed-systems::2",
+      "topic": "distributed-systems",
+      "concept": {
+        "mechanism": "hinted handoff",
+        "object": "writes aimed at an unreachable node"
+      },
+      "query": "notes about hinted handoff, specifically for writes aimed at an unreachable node",
+      "relevant_paths": [
+        "distributed-systems/distributed-systems-01.md",
+        "distributed-systems/distributed-systems-02.md",
+        "distributed-systems/distributed-systems-11.md",
+        "distributed-systems/distributed-systems-14.md"
+      ]
+    },
+    {
+      "id": "distributed-systems::3",
+      "topic": "distributed-systems",
+      "concept": {
+        "mechanism": "vector clock reconciliation",
+        "object": "concurrent conflicting updates"
+      },
+      "query": "vector clock reconciliation: what did we conclude about concurrent conflicting updates?",
+      "relevant_paths": [
+        "distributed-systems/distributed-systems-01.md",
+        "distributed-systems/distributed-systems-02.md",
+        "distributed-systems/distributed-systems-05.md",
+        "distributed-systems/distributed-systems-07.md",
+        "distributed-systems/distributed-systems-11.md",
+        "distributed-systems/distributed-systems-13.md"
+      ]
+    },
+    {
+      "id": "distributed-systems::4",
+      "topic": "distributed-systems",
+      "concept": {
+        "mechanism": "quorum sizing",
+        "object": "a cluster that must survive two failures"
+      },
+      "query": "notes about quorum sizing, specifically for a cluster that must survive two failures",
+      "relevant_paths": [
+        "distributed-systems/distributed-systems-01.md",
+        "distributed-systems/distributed-systems-02.md",
+        "distributed-systems/distributed-systems-03.md",
+        "distributed-systems/distributed-systems-05.md",
+        "distributed-systems/distributed-systems-07.md",
+        "distributed-systems/distributed-systems-11.md",
+        "distributed-systems/distributed-systems-14.md"
+      ]
+    },
+    {
+      "id": "distributed-systems::5",
+      "topic": "distributed-systems",
+      "concept": {
+        "mechanism": "backpressure signalling",
+        "object": "a follower falling behind the log"
+      },
+      "query": "a follower falling behind the log keeps coming up; is backpressure signalling the right lever?",
+      "relevant_paths": [
+        "distributed-systems/distributed-systems-01.md",
+        "distributed-systems/distributed-systems-02.md",
+        "distributed-systems/distributed-systems-05.md",
+        "distributed-systems/distributed-systems-07.md",
+        "distributed-systems/distributed-systems-11.md",
+        "distributed-systems/distributed-systems-14.md"
+      ]
+    },
+    {
+      "id": "compilers::0",
+      "topic": "compilers",
+      "concept": {
+        "mechanism": "register allocation",
+        "object": "a loop body with more live values than registers"
+      },
+      "query": "register allocation: what did we conclude about a loop body with more live values than registers?",
+      "relevant_paths": [
+        "compilers/compilers-01.md",
+        "compilers/compilers-03.md",
+        "compilers/compilers-04.md",
+        "compilers/compilers-07.md",
+        "compilers/compilers-08.md",
+        "compilers/compilers-09.md"
+      ]
+    },
+    {
+      "id": "compilers::1",
+      "topic": "compilers",
+      "concept": {
+        "mechanism": "escape analysis",
+        "object": "objects that never outlive their frame"
+      },
+      "query": "trying to figure out escape analysis for objects that never outlive their frame — where do I start?",
+      "relevant_paths": [
+        "compilers/compilers-01.md",
+        "compilers/compilers-03.md",
+        "compilers/compilers-04.md",
+        "compilers/compilers-07.md",
+        "compilers/compilers-12.md"
+      ]
+    },
+    {
+      "id": "compilers::2",
+      "topic": "compilers",
+      "concept": {
+        "mechanism": "constant folding",
+        "object": "expressions known entirely at compile time"
+      },
+      "query": "is there prior thinking here on constant folding where expressions known entirely at compile time is the problem?",
+      "relevant_paths": [
+        "compilers/compilers-01.md",
+        "compilers/compilers-03.md",
+        "compilers/compilers-04.md",
+        "compilers/compilers-06.md",
+        "compilers/compilers-07.md"
+      ]
+    },
+    {
+      "id": "compilers::3",
+      "topic": "compilers",
+      "concept": {
+        "mechanism": "inlining heuristics",
+        "object": "a small function called from a hot loop"
+      },
+      "query": "trying to figure out inlining heuristics for a small function called from a hot loop — where do I start?",
+      "relevant_paths": [
+        "compilers/compilers-01.md",
+        "compilers/compilers-07.md",
+        "compilers/compilers-08.md",
+        "compilers/compilers-12.md"
+      ]
+    },
+    {
+      "id": "compilers::4",
+      "topic": "compilers",
+      "concept": {
+        "mechanism": "tail call elimination",
+        "object": "deeply recursive helper functions"
+      },
+      "query": "notes about tail call elimination, specifically for deeply recursive helper functions",
+      "relevant_paths": [
+        "compilers/compilers-01.md",
+        "compilers/compilers-03.md",
+        "compilers/compilers-04.md",
+        "compilers/compilers-06.md",
+        "compilers/compilers-08.md",
+        "compilers/compilers-09.md",
+        "compilers/compilers-12.md"
+      ]
+    },
+    {
+      "id": "compilers::5",
+      "topic": "compilers",
+      "concept": {
+        "mechanism": "alias analysis",
+        "object": "two pointers that may reference the same memory"
+      },
+      "query": "looking for anything on alias analysis — the context is two pointers that may reference the same memory",
+      "relevant_paths": [
+        "compilers/compilers-03.md",
+        "compilers/compilers-07.md",
+        "compilers/compilers-09.md",
+        "compilers/compilers-12.md"
+      ]
+    },
+    {
+      "id": "query-optimization::0",
+      "topic": "query-optimization",
+      "concept": {
+        "mechanism": "cardinality estimation",
+        "object": "a join across three correlated columns"
+      },
+      "query": "is there prior thinking here on cardinality estimation where a join across three correlated columns is the problem?",
+      "relevant_paths": [
+        "query-optimization/query-optimization-02.md",
+        "query-optimization/query-optimization-03.md",
+        "query-optimization/query-optimization-08.md",
+        "query-optimization/query-optimization-12.md",
+        "query-optimization/query-optimization-13.md"
+      ]
+    },
+    {
+      "id": "query-optimization::1",
+      "topic": "query-optimization",
+      "concept": {
+        "mechanism": "predicate pushdown",
+        "object": "a filter sitting above an expensive join"
+      },
+      "query": "looking for anything on predicate pushdown — the context is a filter sitting above an expensive join",
+      "relevant_paths": [
+        "query-optimization/query-optimization-02.md",
+        "query-optimization/query-optimization-03.md",
+        "query-optimization/query-optimization-08.md",
+        "query-optimization/query-optimization-09.md",
+        "query-optimization/query-optimization-12.md",
+        "query-optimization/query-optimization-15.md"
+      ]
+    },
+    {
+      "id": "query-optimization::2",
+      "topic": "query-optimization",
+      "concept": {
+        "mechanism": "index-only scans",
+        "object": "queries that select just the indexed columns"
+      },
+      "query": "index-only scans: what did we conclude about queries that select just the indexed columns?",
+      "relevant_paths": [
+        "query-optimization/query-optimization-07.md",
+        "query-optimization/query-optimization-08.md",
+        "query-optimization/query-optimization-09.md",
+        "query-optimization/query-optimization-15.md"
+      ]
+    },
+    {
+      "id": "query-optimization::3",
+      "topic": "query-optimization",
+      "concept": {
+        "mechanism": "plan cache invalidation",
+        "object": "a table whose statistics have gone stale"
+      },
+      "query": "looking for anything on plan cache invalidation — the context is a table whose statistics have gone stale",
+      "relevant_paths": [
+        "query-optimization/query-optimization-02.md",
+        "query-optimization/query-optimization-03.md",
+        "query-optimization/query-optimization-07.md",
+        "query-optimization/query-optimization-08.md",
+        "query-optimization/query-optimization-09.md",
+        "query-optimization/query-optimization-12.md"
+      ]
+    },
+    {
+      "id": "query-optimization::4",
+      "topic": "query-optimization",
+      "concept": {
+        "mechanism": "join reordering",
+        "object": "a star schema with one large fact table"
+      },
+      "query": "is there prior thinking here on join reordering where a star schema with one large fact table is the problem?",
+      "relevant_paths": [
+        "query-optimization/query-optimization-02.md",
+        "query-optimization/query-optimization-03.md",
+        "query-optimization/query-optimization-07.md",
+        "query-optimization/query-optimization-09.md",
+        "query-optimization/query-optimization-12.md",
+        "query-optimization/query-optimization-13.md",
+        "query-optimization/query-optimization-15.md"
+      ]
+    },
+    {
+      "id": "query-optimization::5",
+      "topic": "query-optimization",
+      "concept": {
+        "mechanism": "spill-to-disk sorting",
+        "object": "an ORDER BY larger than working memory"
+      },
+      "query": "trying to figure out spill-to-disk sorting for an ORDER BY larger than working memory — where do I start?",
+      "relevant_paths": [
+        "query-optimization/query-optimization-07.md",
+        "query-optimization/query-optimization-08.md",
+        "query-optimization/query-optimization-09.md",
+        "query-optimization/query-optimization-12.md",
+        "query-optimization/query-optimization-13.md",
+        "query-optimization/query-optimization-15.md"
+      ]
+    },
+    {
+      "id": "computer-networks::0",
+      "topic": "computer-networks",
+      "concept": {
+        "mechanism": "congestion window tuning",
+        "object": "a long-fat pipe with high latency"
+      },
+      "query": "looking for anything on congestion window tuning — the context is a long-fat pipe with high latency",
+      "relevant_paths": [
+        "computer-networks/computer-networks-01.md",
+        "computer-networks/computer-networks-03.md",
+        "computer-networks/computer-networks-07.md",
+        "computer-networks/computer-networks-11.md",
+        "computer-networks/computer-networks-12.md",
+        "computer-networks/computer-networks-15.md"
+      ]
+    },
+    {
+      "id": "computer-networks::1",
+      "topic": "computer-networks",
+      "concept": {
+        "mechanism": "head-of-line blocking avoidance",
+        "object": "many small streams on one connection"
+      },
+      "query": "looking for anything on head-of-line blocking avoidance — the context is many small streams on one connection",
+      "relevant_paths": [
+        "computer-networks/computer-networks-01.md",
+        "computer-networks/computer-networks-03.md",
+        "computer-networks/computer-networks-07.md",
+        "computer-networks/computer-networks-12.md",
+        "computer-networks/computer-networks-15.md"
+      ]
+    },
+    {
+      "id": "computer-networks::2",
+      "topic": "computer-networks",
+      "concept": {
+        "mechanism": "path MTU discovery",
+        "object": "a tunnel that silently drops large packets"
+      },
+      "query": "trying to figure out path MTU discovery for a tunnel that silently drops large packets — where do I start?",
+      "relevant_paths": [
+        "computer-networks/computer-networks-01.md",
+        "computer-networks/computer-networks-03.md",
+        "computer-networks/computer-networks-07.md",
+        "computer-networks/computer-networks-11.md",
+        "computer-networks/computer-networks-12.md"
+      ]
+    },
+    {
+      "id": "computer-networks::3",
+      "topic": "computer-networks",
+      "concept": {
+        "mechanism": "selective acknowledgement",
+        "object": "a burst of loss in a single window"
+      },
+      "query": "what should I know about selective acknowledgement when dealing with a burst of loss in a single window?",
+      "relevant_paths": [
+        "computer-networks/computer-networks-04.md",
+        "computer-networks/computer-networks-11.md",
+        "computer-networks/computer-networks-12.md",
+        "computer-networks/computer-networks-15.md"
+      ]
+    },
+    {
+      "id": "computer-networks::4",
+      "topic": "computer-networks",
+      "concept": {
+        "mechanism": "active queue management",
+        "object": "a router buffer that has grown too deep"
+      },
+      "query": "looking for anything on active queue management — the context is a router buffer that has grown too deep",
+      "relevant_paths": [
+        "computer-networks/computer-networks-03.md",
+        "computer-networks/computer-networks-11.md",
+        "computer-networks/computer-networks-12.md",
+        "computer-networks/computer-networks-15.md"
+      ]
+    },
+    {
+      "id": "computer-networks::5",
+      "topic": "computer-networks",
+      "concept": {
+        "mechanism": "connection migration",
+        "object": "a client whose address changes mid-session"
+      },
+      "query": "trying to figure out connection migration for a client whose address changes mid-session — where do I start?",
+      "relevant_paths": [
+        "computer-networks/computer-networks-04.md",
+        "computer-networks/computer-networks-08.md",
+        "computer-networks/computer-networks-11.md",
+        "computer-networks/computer-networks-15.md"
+      ]
+    },
+    {
+      "id": "operating-systems::0",
+      "topic": "operating-systems",
+      "concept": {
+        "mechanism": "page eviction policy",
+        "object": "a working set larger than physical memory"
+      },
+      "query": "trying to figure out page eviction policy for a working set larger than physical memory — where do I start?",
+      "relevant_paths": [
+        "operating-systems/operating-systems-02.md",
+        "operating-systems/operating-systems-04.md",
+        "operating-systems/operating-systems-06.md",
+        "operating-systems/operating-systems-10.md",
+        "operating-systems/operating-systems-11.md",
+        "operating-systems/operating-systems-12.md",
+        "operating-systems/operating-systems-14.md"
+      ]
+    },
+    {
+      "id": "operating-systems::1",
+      "topic": "operating-systems",
+      "concept": {
+        "mechanism": "copy-on-write forking",
+        "object": "a large process spawning short-lived children"
+      },
+      "query": "a large process spawning short-lived children keeps coming up; is copy-on-write forking the right lever?",
+      "relevant_paths": [
+        "operating-systems/operating-systems-02.md",
+        "operating-systems/operating-systems-06.md",
+        "operating-systems/operating-systems-08.md",
+        "operating-systems/operating-systems-10.md",
+        "operating-systems/operating-systems-11.md",
+        "operating-systems/operating-systems-12.md",
+        "operating-systems/operating-systems-14.md"
+      ]
+    },
+    {
+      "id": "operating-systems::2",
+      "topic": "operating-systems",
+      "concept": {
+        "mechanism": "priority inheritance",
+        "object": "a low-priority thread holding a hot lock"
+      },
+      "query": "notes about priority inheritance, specifically for a low-priority thread holding a hot lock",
+      "relevant_paths": [
+        "operating-systems/operating-systems-02.md",
+        "operating-systems/operating-systems-06.md",
+        "operating-systems/operating-systems-08.md",
+        "operating-systems/operating-systems-10.md",
+        "operating-systems/operating-systems-11.md",
+        "operating-systems/operating-systems-12.md"
+      ]
+    },
+    {
+      "id": "operating-systems::3",
+      "topic": "operating-systems",
+      "concept": {
+        "mechanism": "TLB shootdown",
+        "object": "a mapping unmapped on one core but cached on others"
+      },
+      "query": "is there prior thinking here on TLB shootdown where a mapping unmapped on one core but cached on others is the problem?",
+      "relevant_paths": [
+        "operating-systems/operating-systems-02.md",
+        "operating-systems/operating-systems-04.md",
+        "operating-systems/operating-systems-10.md",
+        "operating-systems/operating-systems-12.md",
+        "operating-systems/operating-systems-14.md"
+      ]
+    },
+    {
+      "id": "operating-systems::4",
+      "topic": "operating-systems",
+      "concept": {
+        "mechanism": "io scheduling fairness",
+        "object": "one process starving the others of disk"
+      },
+      "query": "what should I know about io scheduling fairness when dealing with one process starving the others of disk?",
+      "relevant_paths": [
+        "operating-systems/operating-systems-02.md",
+        "operating-systems/operating-systems-04.md",
+        "operating-systems/operating-systems-06.md",
+        "operating-systems/operating-systems-11.md"
+      ]
+    },
+    {
+      "id": "operating-systems::5",
+      "topic": "operating-systems",
+      "concept": {
+        "mechanism": "lock-free ring buffers",
+        "object": "a producer and consumer on separate cores"
+      },
+      "query": "what should I know about lock-free ring buffers when dealing with a producer and consumer on separate cores?",
+      "relevant_paths": [
+        "operating-systems/operating-systems-02.md",
+        "operating-systems/operating-systems-04.md",
+        "operating-systems/operating-systems-06.md",
+        "operating-systems/operating-systems-08.md",
+        "operating-systems/operating-systems-11.md",
+        "operating-systems/operating-systems-12.md"
+      ]
+    },
+    {
+      "id": "cryptography::0",
+      "topic": "cryptography",
+      "concept": {
+        "mechanism": "nonce reuse detection",
+        "object": "a counter reset after a process restart"
+      },
+      "query": "what should I know about nonce reuse detection when dealing with a counter reset after a process restart?",
+      "relevant_paths": [
+        "cryptography/cryptography-03.md",
+        "cryptography/cryptography-07.md",
+        "cryptography/cryptography-11.md",
+        "cryptography/cryptography-13.md",
+        "cryptography/cryptography-15.md"
+      ]
+    },
+    {
+      "id": "cryptography::1",
+      "topic": "cryptography",
+      "concept": {
+        "mechanism": "constant-time comparison",
+        "object": "a MAC check exposed to timing attacks"
+      },
+      "query": "a MAC check exposed to timing attacks keeps coming up; is constant-time comparison the right lever?",
+      "relevant_paths": [
+        "cryptography/cryptography-03.md",
+        "cryptography/cryptography-07.md",
+        "cryptography/cryptography-09.md",
+        "cryptography/cryptography-11.md",
+        "cryptography/cryptography-13.md"
+      ]
+    },
+    {
+      "id": "cryptography::2",
+      "topic": "cryptography",
+      "concept": {
+        "mechanism": "key rotation scheduling",
+        "object": "long-lived credentials in a shared service"
+      },
+      "query": "long-lived credentials in a shared service keeps coming up; is key rotation scheduling the right lever?",
+      "relevant_paths": [
+        "cryptography/cryptography-03.md",
+        "cryptography/cryptography-05.md",
+        "cryptography/cryptography-07.md",
+        "cryptography/cryptography-09.md",
+        "cryptography/cryptography-15.md"
+      ]
+    },
+    {
+      "id": "cryptography::3",
+      "topic": "cryptography",
+      "concept": {
+        "mechanism": "certificate pinning",
+        "object": "a mobile client on a hostile network"
+      },
+      "query": "looking for anything on certificate pinning — the context is a mobile client on a hostile network",
+      "relevant_paths": [
+        "cryptography/cryptography-03.md",
+        "cryptography/cryptography-04.md",
+        "cryptography/cryptography-05.md",
+        "cryptography/cryptography-13.md"
+      ]
+    },
+    {
+      "id": "cryptography::4",
+      "topic": "cryptography",
+      "concept": {
+        "mechanism": "password hashing cost tuning",
+        "object": "a login endpoint under load"
+      },
+      "query": "password hashing cost tuning: what did we conclude about a login endpoint under load?",
+      "relevant_paths": [
+        "cryptography/cryptography-03.md",
+        "cryptography/cryptography-07.md",
+        "cryptography/cryptography-09.md",
+        "cryptography/cryptography-15.md"
+      ]
+    },
+    {
+      "id": "cryptography::5",
+      "topic": "cryptography",
+      "concept": {
+        "mechanism": "forward secrecy negotiation",
+        "object": "sessions recorded now and broken later"
+      },
+      "query": "looking for anything on forward secrecy negotiation — the context is sessions recorded now and broken later",
+      "relevant_paths": [
+        "cryptography/cryptography-04.md",
+        "cryptography/cryptography-05.md",
+        "cryptography/cryptography-07.md",
+        "cryptography/cryptography-09.md",
+        "cryptography/cryptography-11.md",
+        "cryptography/cryptography-13.md",
+        "cryptography/cryptography-15.md"
+      ]
+    },
+    {
+      "id": "model-training::0",
+      "topic": "model-training",
+      "concept": {
+        "mechanism": "learning rate warmup",
+        "object": "a run that diverges in the first few hundred steps"
+      },
+      "query": "is there prior thinking here on learning rate warmup where a run that diverges in the first few hundred steps is the problem?",
+      "relevant_paths": [
+        "model-training/model-training-03.md",
+        "model-training/model-training-04.md",
+        "model-training/model-training-05.md",
+        "model-training/model-training-07.md",
+        "model-training/model-training-11.md",
+        "model-training/model-training-13.md",
+        "model-training/model-training-14.md"
+      ]
+    },
+    {
+      "id": "model-training::1",
+      "topic": "model-training",
+      "concept": {
+        "mechanism": "gradient clipping",
+        "object": "a loss curve punctuated by sudden spikes"
+      },
+      "query": "gradient clipping: what did we conclude about a loss curve punctuated by sudden spikes?",
+      "relevant_paths": [
+        "model-training/model-training-03.md",
+        "model-training/model-training-04.md",
+        "model-training/model-training-05.md",
+        "model-training/model-training-11.md",
+        "model-training/model-training-13.md",
+        "model-training/model-training-14.md"
+      ]
+    },
+    {
+      "id": "model-training::2",
+      "topic": "model-training",
+      "concept": {
+        "mechanism": "mixed precision loss scaling",
+        "object": "gradients that underflow in half precision"
+      },
+      "query": "how do people usually approach mixed precision loss scaling given gradients that underflow in half precision?",
+      "relevant_paths": [
+        "model-training/model-training-03.md",
+        "model-training/model-training-07.md",
+        "model-training/model-training-11.md",
+        "model-training/model-training-13.md",
+        "model-training/model-training-14.md"
+      ]
+    },
+    {
+      "id": "model-training::3",
+      "topic": "model-training",
+      "concept": {
+        "mechanism": "checkpoint resumption",
+        "object": "a multi-day run interrupted by a node failure"
+      },
+      "query": "trying to figure out checkpoint resumption for a multi-day run interrupted by a node failure — where do I start?",
+      "relevant_paths": [
+        "model-training/model-training-03.md",
+        "model-training/model-training-05.md",
+        "model-training/model-training-06.md",
+        "model-training/model-training-07.md",
+        "model-training/model-training-11.md",
+        "model-training/model-training-13.md",
+        "model-training/model-training-14.md"
+      ]
+    },
+    {
+      "id": "model-training::4",
+      "topic": "model-training",
+      "concept": {
+        "mechanism": "gradient accumulation",
+        "object": "a batch too large to fit on one device"
+      },
+      "query": "trying to figure out gradient accumulation for a batch too large to fit on one device — where do I start?",
+      "relevant_paths": [
+        "model-training/model-training-03.md",
+        "model-training/model-training-04.md",
+        "model-training/model-training-05.md",
+        "model-training/model-training-06.md",
+        "model-training/model-training-07.md",
+        "model-training/model-training-13.md",
+        "model-training/model-training-14.md"
+      ]
+    },
+    {
+      "id": "model-training::5",
+      "topic": "model-training",
+      "concept": {
+        "mechanism": "early stopping criteria",
+        "object": "validation loss that has stopped improving"
+      },
+      "query": "how do people usually approach early stopping criteria given validation loss that has stopped improving?",
+      "relevant_paths": [
+        "model-training/model-training-03.md",
+        "model-training/model-training-05.md",
+        "model-training/model-training-06.md",
+        "model-training/model-training-13.md",
+        "model-training/model-training-14.md"
+      ]
+    },
+    {
+      "id": "information-retrieval::0",
+      "topic": "information-retrieval",
+      "concept": {
+        "mechanism": "hybrid lexical and dense fusion",
+        "object": "queries that mix rare terms and paraphrase"
+      },
+      "query": "is there prior thinking here on hybrid lexical and dense fusion where queries that mix rare terms and paraphrase is the problem?",
+      "relevant_paths": [
+        "information-retrieval/information-retrieval-01.md",
+        "information-retrieval/information-retrieval-04.md",
+        "information-retrieval/information-retrieval-10.md",
+        "information-retrieval/information-retrieval-14.md",
+        "information-retrieval/information-retrieval-15.md"
+      ]
+    },
+    {
+      "id": "information-retrieval::1",
+      "topic": "information-retrieval",
+      "concept": {
+        "mechanism": "chunk boundary selection",
+        "object": "long documents split for embedding"
+      },
+      "query": "is there prior thinking here on chunk boundary selection where long documents split for embedding is the problem?",
+      "relevant_paths": [
+        "information-retrieval/information-retrieval-03.md",
+        "information-retrieval/information-retrieval-04.md",
+        "information-retrieval/information-retrieval-10.md",
+        "information-retrieval/information-retrieval-14.md",
+        "information-retrieval/information-retrieval-15.md"
+      ]
+    },
+    {
+      "id": "information-retrieval::2",
+      "topic": "information-retrieval",
+      "concept": {
+        "mechanism": "query expansion",
+        "object": "short queries missing the document's vocabulary"
+      },
+      "query": "trying to figure out query expansion for short queries missing the document's vocabulary — where do I start?",
+      "relevant_paths": [
+        "information-retrieval/information-retrieval-01.md",
+        "information-retrieval/information-retrieval-03.md",
+        "information-retrieval/information-retrieval-04.md",
+        "information-retrieval/information-retrieval-09.md",
+        "information-retrieval/information-retrieval-10.md",
+        "information-retrieval/information-retrieval-14.md",
+        "information-retrieval/information-retrieval-15.md"
+      ]
+    },
+    {
+      "id": "information-retrieval::3",
+      "topic": "information-retrieval",
+      "concept": {
+        "mechanism": "reranking a candidate set",
+        "object": "a cheap first-stage retriever's top results"
+      },
+      "query": "what should I know about reranking a candidate set when dealing with a cheap first-stage retriever's top results?",
+      "relevant_paths": [
+        "information-retrieval/information-retrieval-01.md",
+        "information-retrieval/information-retrieval-04.md",
+        "information-retrieval/information-retrieval-07.md",
+        "information-retrieval/information-retrieval-09.md",
+        "information-retrieval/information-retrieval-10.md",
+        "information-retrieval/information-retrieval-14.md",
+        "information-retrieval/information-retrieval-15.md"
+      ]
+    },
+    {
+      "id": "information-retrieval::4",
+      "topic": "information-retrieval",
+      "concept": {
+        "mechanism": "negative sampling",
+        "object": "training pairs where hard negatives are rare"
+      },
+      "query": "how do people usually approach negative sampling given training pairs where hard negatives are rare?",
+      "relevant_paths": [
+        "information-retrieval/information-retrieval-03.md",
+        "information-retrieval/information-retrieval-04.md",
+        "information-retrieval/information-retrieval-09.md",
+        "information-retrieval/information-retrieval-10.md",
+        "information-retrieval/information-retrieval-14.md"
+      ]
+    },
+    {
+      "id": "information-retrieval::5",
+      "topic": "information-retrieval",
+      "concept": {
+        "mechanism": "index freshness",
+        "object": "a corpus that changes faster than it is rebuilt"
+      },
+      "query": "trying to figure out index freshness for a corpus that changes faster than it is rebuilt — where do I start?",
+      "relevant_paths": [
+        "information-retrieval/information-retrieval-01.md",
+        "information-retrieval/information-retrieval-04.md",
+        "information-retrieval/information-retrieval-09.md",
+        "information-retrieval/information-retrieval-10.md",
+        "information-retrieval/information-retrieval-14.md",
+        "information-retrieval/information-retrieval-15.md"
+      ]
+    },
+    {
+      "id": "observability::0",
+      "topic": "observability",
+      "concept": {
+        "mechanism": "tail-based sampling",
+        "object": "traces where only the slow ones matter"
+      },
+      "query": "looking for anything on tail-based sampling — the context is traces where only the slow ones matter",
+      "relevant_paths": [
+        "observability/observability-02.md",
+        "observability/observability-07.md",
+        "observability/observability-08.md",
+        "observability/observability-11.md",
+        "observability/observability-14.md"
+      ]
+    },
+    {
+      "id": "observability::1",
+      "topic": "observability",
+      "concept": {
+        "mechanism": "metric cardinality control",
+        "object": "a label containing user identifiers"
+      },
+      "query": "what should I know about metric cardinality control when dealing with a label containing user identifiers?",
+      "relevant_paths": [
+        "observability/observability-02.md",
+        "observability/observability-03.md",
+        "observability/observability-04.md",
+        "observability/observability-07.md",
+        "observability/observability-08.md",
+        "observability/observability-14.md"
+      ]
+    },
+    {
+      "id": "observability::2",
+      "topic": "observability",
+      "concept": {
+        "mechanism": "alert fatigue reduction",
+        "object": "a page that fires every night at the same time"
+      },
+      "query": "looking for anything on alert fatigue reduction — the context is a page that fires every night at the same time",
+      "relevant_paths": [
+        "observability/observability-02.md",
+        "observability/observability-03.md",
+        "observability/observability-04.md",
+        "observability/observability-08.md",
+        "observability/observability-14.md"
+      ]
+    },
+    {
+      "id": "observability::3",
+      "topic": "observability",
+      "concept": {
+        "mechanism": "error budget accounting",
+        "object": "a service that has burned its quarterly budget"
+      },
+      "query": "what should I know about error budget accounting when dealing with a service that has burned its quarterly budget?",
+      "relevant_paths": [
+        "observability/observability-02.md",
+        "observability/observability-03.md",
+        "observability/observability-04.md",
+        "observability/observability-05.md",
+        "observability/observability-08.md",
+        "observability/observability-14.md"
+      ]
+    },
+    {
+      "id": "observability::4",
+      "topic": "observability",
+      "concept": {
+        "mechanism": "structured log correlation",
+        "object": "one request spanning six services"
+      },
+      "query": "how do people usually approach structured log correlation given one request spanning six services?",
+      "relevant_paths": [
+        "observability/observability-02.md",
+        "observability/observability-03.md",
+        "observability/observability-05.md",
+        "observability/observability-08.md",
+        "observability/observability-11.md",
+        "observability/observability-14.md"
+      ]
+    },
+    {
+      "id": "observability::5",
+      "topic": "observability",
+      "concept": {
+        "mechanism": "histogram bucket selection",
+        "object": "latency percentiles that read as flat"
+      },
+      "query": "is there prior thinking here on histogram bucket selection where latency percentiles that read as flat is the problem?",
+      "relevant_paths": [
+        "observability/observability-02.md",
+        "observability/observability-04.md",
+        "observability/observability-05.md",
+        "observability/observability-07.md",
+        "observability/observability-08.md",
+        "observability/observability-11.md"
+      ]
+    },
+    {
+      "id": "container-orchestration::0",
+      "topic": "container-orchestration",
+      "concept": {
+        "mechanism": "readiness probe tuning",
+        "object": "a service that takes 90 seconds to warm up"
+      },
+      "query": "readiness probe tuning: what did we conclude about a service that takes 90 seconds to warm up?",
+      "relevant_paths": [
+        "container-orchestration/container-orchestration-01.md",
+        "container-orchestration/container-orchestration-04.md",
+        "container-orchestration/container-orchestration-05.md",
+        "container-orchestration/container-orchestration-06.md",
+        "container-orchestration/container-orchestration-10.md",
+        "container-orchestration/container-orchestration-14.md"
+      ]
+    },
+    {
+      "id": "container-orchestration::1",
+      "topic": "container-orchestration",
+      "concept": {
+        "mechanism": "resource request sizing",
+        "object": "a workload evicted under memory pressure"
+      },
+      "query": "looking for anything on resource request sizing — the context is a workload evicted under memory pressure",
+      "relevant_paths": [
+        "container-orchestration/container-orchestration-04.md",
+        "container-orchestration/container-orchestration-09.md",
+        "container-orchestration/container-orchestration-10.md",
+        "container-orchestration/container-orchestration-14.md"
+      ]
+    },
+    {
+      "id": "container-orchestration::2",
+      "topic": "container-orchestration",
+      "concept": {
+        "mechanism": "pod disruption budgets",
+        "object": "a node drain during a rolling upgrade"
+      },
+      "query": "a node drain during a rolling upgrade keeps coming up; is pod disruption budgets the right lever?",
+      "relevant_paths": [
+        "container-orchestration/container-orchestration-01.md",
+        "container-orchestration/container-orchestration-02.md",
+        "container-orchestration/container-orchestration-05.md",
+        "container-orchestration/container-orchestration-06.md",
+        "container-orchestration/container-orchestration-09.md"
+      ]
+    },
+    {
+      "id": "container-orchestration::3",
+      "topic": "container-orchestration",
+      "concept": {
+        "mechanism": "anti-affinity placement",
+        "object": "replicas that all landed on one rack"
+      },
+      "query": "anti-affinity placement: what did we conclude about replicas that all landed on one rack?",
+      "relevant_paths": [
+        "container-orchestration/container-orchestration-01.md",
+        "container-orchestration/container-orchestration-04.md",
+        "container-orchestration/container-orchestration-06.md",
+        "container-orchestration/container-orchestration-10.md",
+        "container-orchestration/container-orchestration-14.md"
+      ]
+    },
+    {
+      "id": "container-orchestration::4",
+      "topic": "container-orchestration",
+      "concept": {
+        "mechanism": "horizontal autoscaling signals",
+        "object": "traffic that spikes faster than pods start"
+      },
+      "query": "traffic that spikes faster than pods start keeps coming up; is horizontal autoscaling signals the right lever?",
+      "relevant_paths": [
+        "container-orchestration/container-orchestration-01.md",
+        "container-orchestration/container-orchestration-02.md",
+        "container-orchestration/container-orchestration-05.md",
+        "container-orchestration/container-orchestration-06.md",
+        "container-orchestration/container-orchestration-09.md",
+        "container-orchestration/container-orchestration-10.md"
+      ]
+    },
+    {
+      "id": "container-orchestration::5",
+      "topic": "container-orchestration",
+      "concept": {
+        "mechanism": "graceful shutdown handling",
+        "object": "in-flight requests during a deploy"
+      },
+      "query": "graceful shutdown handling: what did we conclude about in-flight requests during a deploy?",
+      "relevant_paths": [
+        "container-orchestration/container-orchestration-01.md",
+        "container-orchestration/container-orchestration-02.md",
+        "container-orchestration/container-orchestration-05.md",
+        "container-orchestration/container-orchestration-09.md"
+      ]
+    },
+    {
+      "id": "frontend-rendering::0",
+      "topic": "frontend-rendering",
+      "concept": {
+        "mechanism": "hydration deferral",
+        "object": "a page whose interactivity lags behind first paint"
+      },
+      "query": "is there prior thinking here on hydration deferral where a page whose interactivity lags behind first paint is the problem?",
+      "relevant_paths": [
+        "frontend-rendering/frontend-rendering-05.md",
+        "frontend-rendering/frontend-rendering-06.md",
+        "frontend-rendering/frontend-rendering-10.md",
+        "frontend-rendering/frontend-rendering-12.md"
+      ]
+    },
+    {
+      "id": "frontend-rendering::1",
+      "topic": "frontend-rendering",
+      "concept": {
+        "mechanism": "layout shift prevention",
+        "object": "images that arrive without declared dimensions"
+      },
+      "query": "notes about layout shift prevention, specifically for images that arrive without declared dimensions",
+      "relevant_paths": [
+        "frontend-rendering/frontend-rendering-06.md",
+        "frontend-rendering/frontend-rendering-08.md",
+        "frontend-rendering/frontend-rendering-10.md",
+        "frontend-rendering/frontend-rendering-12.md",
+        "frontend-rendering/frontend-rendering-14.md",
+        "frontend-rendering/frontend-rendering-15.md"
+      ]
+    },
+    {
+      "id": "frontend-rendering::2",
+      "topic": "frontend-rendering",
+      "concept": {
+        "mechanism": "list virtualisation",
+        "object": "a table rendering ten thousand rows"
+      },
+      "query": "is there prior thinking here on list virtualisation where a table rendering ten thousand rows is the problem?",
+      "relevant_paths": [
+        "frontend-rendering/frontend-rendering-04.md",
+        "frontend-rendering/frontend-rendering-06.md",
+        "frontend-rendering/frontend-rendering-10.md",
+        "frontend-rendering/frontend-rendering-14.md",
+        "frontend-rendering/frontend-rendering-15.md"
+      ]
+    },
+    {
+      "id": "frontend-rendering::3",
+      "topic": "frontend-rendering",
+      "concept": {
+        "mechanism": "bundle splitting",
+        "object": "a route that pulls in the whole application"
+      },
+      "query": "looking for anything on bundle splitting — the context is a route that pulls in the whole application",
+      "relevant_paths": [
+        "frontend-rendering/frontend-rendering-05.md",
+        "frontend-rendering/frontend-rendering-06.md",
+        "frontend-rendering/frontend-rendering-10.md",
+        "frontend-rendering/frontend-rendering-12.md",
+        "frontend-rendering/frontend-rendering-14.md",
+        "frontend-rendering/frontend-rendering-15.md"
+      ]
+    },
+    {
+      "id": "frontend-rendering::4",
+      "topic": "frontend-rendering",
+      "concept": {
+        "mechanism": "render memoisation",
+        "object": "a component re-rendering on every parent update"
+      },
+      "query": "looking for anything on render memoisation — the context is a component re-rendering on every parent update",
+      "relevant_paths": [
+        "frontend-rendering/frontend-rendering-04.md",
+        "frontend-rendering/frontend-rendering-05.md",
+        "frontend-rendering/frontend-rendering-06.md",
+        "frontend-rendering/frontend-rendering-10.md",
+        "frontend-rendering/frontend-rendering-12.md"
+      ]
+    },
+    {
+      "id": "frontend-rendering::5",
+      "topic": "frontend-rendering",
+      "concept": {
+        "mechanism": "main thread yielding",
+        "object": "a long task blocking user input"
+      },
+      "query": "is there prior thinking here on main thread yielding where a long task blocking user input is the problem?",
+      "relevant_paths": [
+        "frontend-rendering/frontend-rendering-05.md",
+        "frontend-rendering/frontend-rendering-08.md",
+        "frontend-rendering/frontend-rendering-10.md",
+        "frontend-rendering/frontend-rendering-12.md",
+        "frontend-rendering/frontend-rendering-14.md"
+      ]
+    },
+    {
+      "id": "api-design::0",
+      "topic": "api-design",
+      "concept": {
+        "mechanism": "idempotency key handling",
+        "object": "a client that retries after a timeout"
+      },
+      "query": "notes about idempotency key handling, specifically for a client that retries after a timeout",
+      "relevant_paths": [
+        "api-design/api-design-04.md",
+        "api-design/api-design-06.md",
+        "api-design/api-design-08.md",
+        "api-design/api-design-13.md",
+        "api-design/api-design-15.md"
+      ]
+    },
+    {
+      "id": "api-design::1",
+      "topic": "api-design",
+      "concept": {
+        "mechanism": "cursor-based pagination",
+        "object": "a list that changes while being paged"
+      },
+      "query": "a list that changes while being paged keeps coming up; is cursor-based pagination the right lever?",
+      "relevant_paths": [
+        "api-design/api-design-06.md",
+        "api-design/api-design-08.md",
+        "api-design/api-design-13.md",
+        "api-design/api-design-14.md"
+      ]
+    },
+    {
+      "id": "api-design::2",
+      "topic": "api-design",
+      "concept": {
+        "mechanism": "deprecation sequencing",
+        "object": "a field three major clients still read"
+      },
+      "query": "is there prior thinking here on deprecation sequencing where a field three major clients still read is the problem?",
+      "relevant_paths": [
+        "api-design/api-design-02.md",
+        "api-design/api-design-06.md",
+        "api-design/api-design-13.md",
+        "api-design/api-design-15.md"
+      ]
+    },
+    {
+      "id": "api-design::3",
+      "topic": "api-design",
+      "concept": {
+        "mechanism": "rate limit signalling",
+        "object": "a caller that cannot tell why it was throttled"
+      },
+      "query": "a caller that cannot tell why it was throttled keeps coming up; is rate limit signalling the right lever?",
+      "relevant_paths": [
+        "api-design/api-design-02.md",
+        "api-design/api-design-04.md",
+        "api-design/api-design-06.md",
+        "api-design/api-design-08.md",
+        "api-design/api-design-13.md"
+      ]
+    },
+    {
+      "id": "api-design::4",
+      "topic": "api-design",
+      "concept": {
+        "mechanism": "partial failure reporting",
+        "object": "a batch endpoint where two items fail"
+      },
+      "query": "looking for anything on partial failure reporting — the context is a batch endpoint where two items fail",
+      "relevant_paths": [
+        "api-design/api-design-02.md",
+        "api-design/api-design-06.md",
+        "api-design/api-design-08.md",
+        "api-design/api-design-10.md",
+        "api-design/api-design-13.md",
+        "api-design/api-design-14.md",
+        "api-design/api-design-15.md"
+      ]
+    },
+    {
+      "id": "api-design::5",
+      "topic": "api-design",
+      "concept": {
+        "mechanism": "schema evolution rules",
+        "object": "adding a required field to a live payload"
+      },
+      "query": "is there prior thinking here on schema evolution rules where adding a required field to a live payload is the problem?",
+      "relevant_paths": [
+        "api-design/api-design-02.md",
+        "api-design/api-design-04.md",
+        "api-design/api-design-06.md",
+        "api-design/api-design-08.md",
+        "api-design/api-design-10.md",
+        "api-design/api-design-13.md",
+        "api-design/api-design-14.md"
+      ]
+    },
+    {
+      "id": "application-security::0",
+      "topic": "application-security",
+      "concept": {
+        "mechanism": "server-side authorisation checks",
+        "object": "an endpoint trusting a client-supplied id"
+      },
+      "query": "what should I know about server-side authorisation checks when dealing with an endpoint trusting a client-supplied id?",
+      "relevant_paths": [
+        "application-security/application-security-01.md",
+        "application-security/application-security-13.md",
+        "application-security/application-security-14.md",
+        "application-security/application-security-15.md"
+      ]
+    },
+    {
+      "id": "application-security::1",
+      "topic": "application-security",
+      "concept": {
+        "mechanism": "output encoding",
+        "object": "user text rendered back into a template"
+      },
+      "query": "trying to figure out output encoding for user text rendered back into a template — where do I start?",
+      "relevant_paths": [
+        "application-security/application-security-01.md",
+        "application-security/application-security-03.md",
+        "application-security/application-security-11.md",
+        "application-security/application-security-12.md",
+        "application-security/application-security-15.md"
+      ]
+    },
+    {
+      "id": "application-security::2",
+      "topic": "application-security",
+      "concept": {
+        "mechanism": "secret rotation after exposure",
+        "object": "a credential committed to a repository"
+      },
+      "query": "trying to figure out secret rotation after exposure for a credential committed to a repository — where do I start?",
+      "relevant_paths": [
+        "application-security/application-security-03.md",
+        "application-security/application-security-10.md",
+        "application-security/application-security-11.md",
+        "application-security/application-security-12.md",
+        "application-security/application-security-13.md",
+        "application-security/application-security-14.md",
+        "application-security/application-security-15.md"
+      ]
+    },
+    {
+      "id": "application-security::3",
+      "topic": "application-security",
+      "concept": {
+        "mechanism": "dependency pinning",
+        "object": "a transitive package updated without review"
+      },
+      "query": "looking for anything on dependency pinning — the context is a transitive package updated without review",
+      "relevant_paths": [
+        "application-security/application-security-03.md",
+        "application-security/application-security-11.md",
+        "application-security/application-security-12.md",
+        "application-security/application-security-14.md",
+        "application-security/application-security-15.md"
+      ]
+    },
+    {
+      "id": "application-security::4",
+      "topic": "application-security",
+      "concept": {
+        "mechanism": "session invalidation",
+        "object": "a password change that leaves tokens alive"
+      },
+      "query": "notes about session invalidation, specifically for a password change that leaves tokens alive",
+      "relevant_paths": [
+        "application-security/application-security-03.md",
+        "application-security/application-security-10.md",
+        "application-security/application-security-11.md",
+        "application-security/application-security-13.md",
+        "application-security/application-security-14.md",
+        "application-security/application-security-15.md"
+      ]
+    },
+    {
+      "id": "application-security::5",
+      "topic": "application-security",
+      "concept": {
+        "mechanism": "rate limiting on auth",
+        "object": "credential stuffing against a login form"
+      },
+      "query": "looking for anything on rate limiting on auth — the context is credential stuffing against a login form",
+      "relevant_paths": [
+        "application-security/application-security-03.md",
+        "application-security/application-security-10.md",
+        "application-security/application-security-11.md",
+        "application-security/application-security-12.md",
+        "application-security/application-security-14.md"
+      ]
+    },
+    {
+      "id": "data-pipelines::0",
+      "topic": "data-pipelines",
+      "concept": {
+        "mechanism": "watermark handling",
+        "object": "events that arrive hours after their timestamp"
+      },
+      "query": "what should I know about watermark handling when dealing with events that arrive hours after their timestamp?",
+      "relevant_paths": [
+        "data-pipelines/data-pipelines-01.md",
+        "data-pipelines/data-pipelines-06.md",
+        "data-pipelines/data-pipelines-07.md",
+        "data-pipelines/data-pipelines-11.md",
+        "data-pipelines/data-pipelines-14.md"
+      ]
+    },
+    {
+      "id": "data-pipelines::1",
+      "topic": "data-pipelines",
+      "concept": {
+        "mechanism": "exactly-once sink writes",
+        "object": "a job replayed after a mid-batch crash"
+      },
+      "query": "notes about exactly-once sink writes, specifically for a job replayed after a mid-batch crash",
+      "relevant_paths": [
+        "data-pipelines/data-pipelines-01.md",
+        "data-pipelines/data-pipelines-04.md",
+        "data-pipelines/data-pipelines-06.md",
+        "data-pipelines/data-pipelines-10.md",
+        "data-pipelines/data-pipelines-11.md",
+        "data-pipelines/data-pipelines-12.md"
+      ]
+    },
+    {
+      "id": "data-pipelines::2",
+      "topic": "data-pipelines",
+      "concept": {
+        "mechanism": "backfill isolation",
+        "object": "a historical reload running beside live traffic"
+      },
+      "query": "is there prior thinking here on backfill isolation where a historical reload running beside live traffic is the problem?",
+      "relevant_paths": [
+        "data-pipelines/data-pipelines-01.md",
+        "data-pipelines/data-pipelines-10.md",
+        "data-pipelines/data-pipelines-11.md",
+        "data-pipelines/data-pipelines-12.md",
+        "data-pipelines/data-pipelines-14.md"
+      ]
+    },
+    {
+      "id": "data-pipelines::3",
+      "topic": "data-pipelines",
+      "concept": {
+        "mechanism": "partition key selection",
+        "object": "one key holding most of the volume"
+      },
+      "query": "partition key selection: what did we conclude about one key holding most of the volume?",
+      "relevant_paths": [
+        "data-pipelines/data-pipelines-01.md",
+        "data-pipelines/data-pipelines-06.md",
+        "data-pipelines/data-pipelines-11.md",
+        "data-pipelines/data-pipelines-14.md"
+      ]
+    },
+    {
+      "id": "data-pipelines::4",
+      "topic": "data-pipelines",
+      "concept": {
+        "mechanism": "schema compatibility checks",
+        "object": "a producer that renamed a column"
+      },
+      "query": "a producer that renamed a column keeps coming up; is schema compatibility checks the right lever?",
+      "relevant_paths": [
+        "data-pipelines/data-pipelines-04.md",
+        "data-pipelines/data-pipelines-06.md",
+        "data-pipelines/data-pipelines-07.md",
+        "data-pipelines/data-pipelines-10.md",
+        "data-pipelines/data-pipelines-11.md",
+        "data-pipelines/data-pipelines-12.md",
+        "data-pipelines/data-pipelines-14.md"
+      ]
+    },
+    {
+      "id": "data-pipelines::5",
+      "topic": "data-pipelines",
+      "concept": {
+        "mechanism": "dead letter triage",
+        "object": "records rejected silently for a week"
+      },
+      "query": "looking for anything on dead letter triage — the context is records rejected silently for a week",
+      "relevant_paths": [
+        "data-pipelines/data-pipelines-04.md",
+        "data-pipelines/data-pipelines-07.md",
+        "data-pipelines/data-pipelines-10.md",
+        "data-pipelines/data-pipelines-12.md",
+        "data-pipelines/data-pipelines-14.md"
+      ]
+    },
+    {
+      "id": "embedded-firmware::0",
+      "topic": "embedded-firmware",
+      "concept": {
+        "mechanism": "watchdog timer strategy",
+        "object": "a task that occasionally blocks for seconds"
+      },
+      "query": "a task that occasionally blocks for seconds keeps coming up; is watchdog timer strategy the right lever?",
+      "relevant_paths": [
+        "embedded-firmware/embedded-firmware-01.md",
+        "embedded-firmware/embedded-firmware-03.md",
+        "embedded-firmware/embedded-firmware-07.md",
+        "embedded-firmware/embedded-firmware-11.md",
+        "embedded-firmware/embedded-firmware-13.md",
+        "embedded-firmware/embedded-firmware-14.md",
+        "embedded-firmware/embedded-firmware-15.md"
+      ]
+    },
+    {
+      "id": "embedded-firmware::1",
+      "topic": "embedded-firmware",
+      "concept": {
+        "mechanism": "interrupt latency budgeting",
+        "object": "a sensor sampled at a fixed rate"
+      },
+      "query": "how do people usually approach interrupt latency budgeting given a sensor sampled at a fixed rate?",
+      "relevant_paths": [
+        "embedded-firmware/embedded-firmware-01.md",
+        "embedded-firmware/embedded-firmware-05.md",
+        "embedded-firmware/embedded-firmware-07.md",
+        "embedded-firmware/embedded-firmware-11.md"
+      ]
+    },
+    {
+      "id": "embedded-firmware::2",
+      "topic": "embedded-firmware",
+      "concept": {
+        "mechanism": "atomic firmware updates",
+        "object": "a device losing power mid-flash"
+      },
+      "query": "how do people usually approach atomic firmware updates given a device losing power mid-flash?",
+      "relevant_paths": [
+        "embedded-firmware/embedded-firmware-01.md",
+        "embedded-firmware/embedded-firmware-03.md",
+        "embedded-firmware/embedded-firmware-05.md",
+        "embedded-firmware/embedded-firmware-07.md",
+        "embedded-firmware/embedded-firmware-11.md",
+        "embedded-firmware/embedded-firmware-13.md",
+        "embedded-firmware/embedded-firmware-14.md"
+      ]
+    },
+    {
+      "id": "embedded-firmware::3",
+      "topic": "embedded-firmware",
+      "concept": {
+        "mechanism": "low-power sleep transitions",
+        "object": "a battery device waking on interrupt"
+      },
+      "query": "is there prior thinking here on low-power sleep transitions where a battery device waking on interrupt is the problem?",
+      "relevant_paths": [
+        "embedded-firmware/embedded-firmware-01.md",
+        "embedded-firmware/embedded-firmware-05.md",
+        "embedded-firmware/embedded-firmware-11.md",
+        "embedded-firmware/embedded-firmware-13.md"
+      ]
+    },
+    {
+      "id": "embedded-firmware::4",
+      "topic": "embedded-firmware",
+      "concept": {
+        "mechanism": "DMA buffer ownership",
+        "object": "a peripheral writing while the CPU reads"
+      },
+      "query": "trying to figure out DMA buffer ownership for a peripheral writing while the CPU reads — where do I start?",
+      "relevant_paths": [
+        "embedded-firmware/embedded-firmware-01.md",
+        "embedded-firmware/embedded-firmware-03.md",
+        "embedded-firmware/embedded-firmware-05.md",
+        "embedded-firmware/embedded-firmware-11.md",
+        "embedded-firmware/embedded-firmware-13.md",
+        "embedded-firmware/embedded-firmware-14.md",
+        "embedded-firmware/embedded-firmware-15.md"
+      ]
+    },
+    {
+      "id": "embedded-firmware::5",
+      "topic": "embedded-firmware",
+      "concept": {
+        "mechanism": "brownout recovery",
+        "object": "state written during an unstable supply"
+      },
+      "query": "brownout recovery: what did we conclude about state written during an unstable supply?",
+      "relevant_paths": [
+        "embedded-firmware/embedded-firmware-01.md",
+        "embedded-firmware/embedded-firmware-03.md",
+        "embedded-firmware/embedded-firmware-05.md",
+        "embedded-firmware/embedded-firmware-11.md",
+        "embedded-firmware/embedded-firmware-13.md",
+        "embedded-firmware/embedded-firmware-14.md",
+        "embedded-firmware/embedded-firmware-15.md"
+      ]
+    },
+    {
+      "id": "game-engines::0",
+      "topic": "game-engines",
+      "concept": {
+        "mechanism": "fixed timestep integration",
+        "object": "physics that behaves differently at high frame rates"
+      },
+      "query": "is there prior thinking here on fixed timestep integration where physics that behaves differently at high frame rates is the problem?",
+      "relevant_paths": [
+        "game-engines/game-engines-03.md",
+        "game-engines/game-engines-11.md",
+        "game-engines/game-engines-12.md",
+        "game-engines/game-engines-14.md"
+      ]
+    },
+    {
+      "id": "game-engines::1",
+      "topic": "game-engines",
+      "concept": {
+        "mechanism": "broadphase collision culling",
+        "object": "a scene with thousands of colliders"
+      },
+      "query": "how do people usually approach broadphase collision culling given a scene with thousands of colliders?",
+      "relevant_paths": [
+        "game-engines/game-engines-03.md",
+        "game-engines/game-engines-06.md",
+        "game-engines/game-engines-08.md",
+        "game-engines/game-engines-12.md",
+        "game-engines/game-engines-14.md"
+      ]
+    },
+    {
+      "id": "game-engines::2",
+      "topic": "game-engines",
+      "concept": {
+        "mechanism": "draw call batching",
+        "object": "many small meshes sharing one material"
+      },
+      "query": "what should I know about draw call batching when dealing with many small meshes sharing one material?",
+      "relevant_paths": [
+        "game-engines/game-engines-01.md",
+        "game-engines/game-engines-03.md",
+        "game-engines/game-engines-08.md",
+        "game-engines/game-engines-11.md",
+        "game-engines/game-engines-12.md",
+        "game-engines/game-engines-14.md"
+      ]
+    },
+    {
+      "id": "game-engines::3",
+      "topic": "game-engines",
+      "concept": {
+        "mechanism": "object pooling",
+        "object": "projectiles allocated every frame"
+      },
+      "query": "notes about object pooling, specifically for projectiles allocated every frame",
+      "relevant_paths": [
+        "game-engines/game-engines-01.md",
+        "game-engines/game-engines-03.md",
+        "game-engines/game-engines-06.md",
+        "game-engines/game-engines-08.md",
+        "game-engines/game-engines-11.md",
+        "game-engines/game-engines-12.md",
+        "game-engines/game-engines-15.md"
+      ]
+    },
+    {
+      "id": "game-engines::4",
+      "topic": "game-engines",
+      "concept": {
+        "mechanism": "level of detail switching",
+        "object": "distant models costing full geometry"
+      },
+      "query": "notes about level of detail switching, specifically for distant models costing full geometry",
+      "relevant_paths": [
+        "game-engines/game-engines-01.md",
+        "game-engines/game-engines-03.md",
+        "game-engines/game-engines-11.md",
+        "game-engines/game-engines-12.md",
+        "game-engines/game-engines-15.md"
+      ]
+    },
+    {
+      "id": "game-engines::5",
+      "topic": "game-engines",
+      "concept": {
+        "mechanism": "frame pacing smoothing",
+        "object": "a frame time that alternates long and short"
+      },
+      "query": "is there prior thinking here on frame pacing smoothing where a frame time that alternates long and short is the problem?",
+      "relevant_paths": [
+        "game-engines/game-engines-01.md",
+        "game-engines/game-engines-03.md",
+        "game-engines/game-engines-06.md",
+        "game-engines/game-engines-12.md",
+        "game-engines/game-engines-14.md",
+        "game-engines/game-engines-15.md"
+      ]
+    },
+    {
+      "id": "audio-dsp::0",
+      "topic": "audio-dsp",
+      "concept": {
+        "mechanism": "anti-aliasing before decimation",
+        "object": "a signal downsampled by a factor of four"
+      },
+      "query": "how do people usually approach anti-aliasing before decimation given a signal downsampled by a factor of four?",
+      "relevant_paths": [
+        "audio-dsp/audio-dsp-01.md",
+        "audio-dsp/audio-dsp-04.md",
+        "audio-dsp/audio-dsp-07.md",
+        "audio-dsp/audio-dsp-08.md",
+        "audio-dsp/audio-dsp-09.md",
+        "audio-dsp/audio-dsp-10.md",
+        "audio-dsp/audio-dsp-11.md"
+      ]
+    },
+    {
+      "id": "audio-dsp::1",
+      "topic": "audio-dsp",
+      "concept": {
+        "mechanism": "overlap-add convolution",
+        "object": "a long reverb impulse applied in real time"
+      },
+      "query": "is there prior thinking here on overlap-add convolution where a long reverb impulse applied in real time is the problem?",
+      "relevant_paths": [
+        "audio-dsp/audio-dsp-01.md",
+        "audio-dsp/audio-dsp-07.md",
+        "audio-dsp/audio-dsp-08.md",
+        "audio-dsp/audio-dsp-09.md",
+        "audio-dsp/audio-dsp-14.md"
+      ]
+    },
+    {
+      "id": "audio-dsp::2",
+      "topic": "audio-dsp",
+      "concept": {
+        "mechanism": "denormal number avoidance",
+        "object": "a filter tail decaying toward silence"
+      },
+      "query": "what should I know about denormal number avoidance when dealing with a filter tail decaying toward silence?",
+      "relevant_paths": [
+        "audio-dsp/audio-dsp-04.md",
+        "audio-dsp/audio-dsp-07.md",
+        "audio-dsp/audio-dsp-08.md",
+        "audio-dsp/audio-dsp-09.md",
+        "audio-dsp/audio-dsp-11.md",
+        "audio-dsp/audio-dsp-14.md"
+      ]
+    },
+    {
+      "id": "audio-dsp::3",
+      "topic": "audio-dsp",
+      "concept": {
+        "mechanism": "click-free parameter smoothing",
+        "object": "a gain knob moved during playback"
+      },
+      "query": "a gain knob moved during playback keeps coming up; is click-free parameter smoothing the right lever?",
+      "relevant_paths": [
+        "audio-dsp/audio-dsp-01.md",
+        "audio-dsp/audio-dsp-08.md",
+        "audio-dsp/audio-dsp-09.md",
+        "audio-dsp/audio-dsp-14.md"
+      ]
+    },
+    {
+      "id": "audio-dsp::4",
+      "topic": "audio-dsp",
+      "concept": {
+        "mechanism": "lock-free audio callbacks",
+        "object": "a render thread that must never block"
+      },
+      "query": "trying to figure out lock-free audio callbacks for a render thread that must never block — where do I start?",
+      "relevant_paths": [
+        "audio-dsp/audio-dsp-01.md",
+        "audio-dsp/audio-dsp-04.md",
+        "audio-dsp/audio-dsp-08.md",
+        "audio-dsp/audio-dsp-10.md",
+        "audio-dsp/audio-dsp-14.md"
+      ]
+    },
+    {
+      "id": "audio-dsp::5",
+      "topic": "audio-dsp",
+      "concept": {
+        "mechanism": "phase-coherent resampling",
+        "object": "two channels resampled independently"
+      },
+      "query": "phase-coherent resampling: what did we conclude about two channels resampled independently?",
+      "relevant_paths": [
+        "audio-dsp/audio-dsp-01.md",
+        "audio-dsp/audio-dsp-04.md",
+        "audio-dsp/audio-dsp-07.md",
+        "audio-dsp/audio-dsp-08.md",
+        "audio-dsp/audio-dsp-09.md",
+        "audio-dsp/audio-dsp-10.md",
+        "audio-dsp/audio-dsp-14.md"
+      ]
+    },
+    {
+      "id": "computer-graphics::0",
+      "topic": "computer-graphics",
+      "concept": {
+        "mechanism": "shadow map bias tuning",
+        "object": "surfaces showing acne at grazing angles"
+      },
+      "query": "trying to figure out shadow map bias tuning for surfaces showing acne at grazing angles — where do I start?",
+      "relevant_paths": [
+        "computer-graphics/computer-graphics-02.md",
+        "computer-graphics/computer-graphics-04.md",
+        "computer-graphics/computer-graphics-13.md",
+        "computer-graphics/computer-graphics-15.md"
+      ]
+    },
+    {
+      "id": "computer-graphics::1",
+      "topic": "computer-graphics",
+      "concept": {
+        "mechanism": "mipmap selection",
+        "object": "textures shimmering in the distance"
+      },
+      "query": "trying to figure out mipmap selection for textures shimmering in the distance — where do I start?",
+      "relevant_paths": [
+        "computer-graphics/computer-graphics-01.md",
+        "computer-graphics/computer-graphics-02.md",
+        "computer-graphics/computer-graphics-04.md",
+        "computer-graphics/computer-graphics-10.md"
+      ]
+    },
+    {
+      "id": "computer-graphics::2",
+      "topic": "computer-graphics",
+      "concept": {
+        "mechanism": "importance sampling",
+        "object": "a path tracer converging slowly on bright lights"
+      },
+      "query": "a path tracer converging slowly on bright lights keeps coming up; is importance sampling the right lever?",
+      "relevant_paths": [
+        "computer-graphics/computer-graphics-02.md",
+        "computer-graphics/computer-graphics-04.md",
+        "computer-graphics/computer-graphics-05.md",
+        "computer-graphics/computer-graphics-10.md",
+        "computer-graphics/computer-graphics-13.md",
+        "computer-graphics/computer-graphics-15.md"
+      ]
+    },
+    {
+      "id": "computer-graphics::3",
+      "topic": "computer-graphics",
+      "concept": {
+        "mechanism": "gamma-correct blending",
+        "object": "colours composited in the wrong space"
+      },
+      "query": "how do people usually approach gamma-correct blending given colours composited in the wrong space?",
+      "relevant_paths": [
+        "computer-graphics/computer-graphics-01.md",
+        "computer-graphics/computer-graphics-04.md",
+        "computer-graphics/computer-graphics-05.md",
+        "computer-graphics/computer-graphics-10.md",
+        "computer-graphics/computer-graphics-12.md",
+        "computer-graphics/computer-graphics-15.md"
+      ]
+    },
+    {
+      "id": "computer-graphics::4",
+      "topic": "computer-graphics",
+      "concept": {
+        "mechanism": "depth prepass",
+        "object": "an expensive shader run on hidden fragments"
+      },
+      "query": "depth prepass: what did we conclude about an expensive shader run on hidden fragments?",
+      "relevant_paths": [
+        "computer-graphics/computer-graphics-02.md",
+        "computer-graphics/computer-graphics-10.md",
+        "computer-graphics/computer-graphics-13.md",
+        "computer-graphics/computer-graphics-15.md"
+      ]
+    },
+    {
+      "id": "computer-graphics::5",
+      "topic": "computer-graphics",
+      "concept": {
+        "mechanism": "temporal reprojection",
+        "object": "samples reused across consecutive frames"
+      },
+      "query": "looking for anything on temporal reprojection — the context is samples reused across consecutive frames",
+      "relevant_paths": [
+        "computer-graphics/computer-graphics-01.md",
+        "computer-graphics/computer-graphics-02.md",
+        "computer-graphics/computer-graphics-05.md",
+        "computer-graphics/computer-graphics-10.md",
+        "computer-graphics/computer-graphics-12.md",
+        "computer-graphics/computer-graphics-13.md"
+      ]
+    },
+    {
+      "id": "robotics-control::0",
+      "topic": "robotics-control",
+      "concept": {
+        "mechanism": "integral windup prevention",
+        "object": "an actuator held at saturation"
+      },
+      "query": "an actuator held at saturation keeps coming up; is integral windup prevention the right lever?",
+      "relevant_paths": [
+        "robotics-control/robotics-control-02.md",
+        "robotics-control/robotics-control-05.md",
+        "robotics-control/robotics-control-07.md",
+        "robotics-control/robotics-control-09.md",
+        "robotics-control/robotics-control-12.md",
+        "robotics-control/robotics-control-14.md",
+        "robotics-control/robotics-control-15.md"
+      ]
+    },
+    {
+      "id": "robotics-control::1",
+      "topic": "robotics-control",
+      "concept": {
+        "mechanism": "sensor fusion filtering",
+        "object": "an encoder and an IMU disagreeing"
+      },
+      "query": "trying to figure out sensor fusion filtering for an encoder and an IMU disagreeing — where do I start?",
+      "relevant_paths": [
+        "robotics-control/robotics-control-05.md",
+        "robotics-control/robotics-control-07.md",
+        "robotics-control/robotics-control-12.md",
+        "robotics-control/robotics-control-13.md",
+        "robotics-control/robotics-control-15.md"
+      ]
+    },
+    {
+      "id": "robotics-control::2",
+      "topic": "robotics-control",
+      "concept": {
+        "mechanism": "trajectory smoothing",
+        "object": "a path with discontinuous acceleration"
+      },
+      "query": "trying to figure out trajectory smoothing for a path with discontinuous acceleration — where do I start?",
+      "relevant_paths": [
+        "robotics-control/robotics-control-05.md",
+        "robotics-control/robotics-control-07.md",
+        "robotics-control/robotics-control-14.md",
+        "robotics-control/robotics-control-15.md"
+      ]
+    },
+    {
+      "id": "robotics-control::3",
+      "topic": "robotics-control",
+      "concept": {
+        "mechanism": "deadband compensation",
+        "object": "a joint that does not move for small commands"
+      },
+      "query": "how do people usually approach deadband compensation given a joint that does not move for small commands?",
+      "relevant_paths": [
+        "robotics-control/robotics-control-02.md",
+        "robotics-control/robotics-control-09.md",
+        "robotics-control/robotics-control-12.md",
+        "robotics-control/robotics-control-14.md",
+        "robotics-control/robotics-control-15.md"
+      ]
+    },
+    {
+      "id": "robotics-control::4",
+      "topic": "robotics-control",
+      "concept": {
+        "mechanism": "control loop rate selection",
+        "object": "a plant with fast mechanical resonance"
+      },
+      "query": "control loop rate selection: what did we conclude about a plant with fast mechanical resonance?",
+      "relevant_paths": [
+        "robotics-control/robotics-control-02.md",
+        "robotics-control/robotics-control-12.md",
+        "robotics-control/robotics-control-13.md",
+        "robotics-control/robotics-control-14.md"
+      ]
+    },
+    {
+      "id": "robotics-control::5",
+      "topic": "robotics-control",
+      "concept": {
+        "mechanism": "feedforward modelling",
+        "object": "a load whose weight is known in advance"
+      },
+      "query": "notes about feedforward modelling, specifically for a load whose weight is known in advance",
+      "relevant_paths": [
+        "robotics-control/robotics-control-02.md",
+        "robotics-control/robotics-control-05.md",
+        "robotics-control/robotics-control-07.md",
+        "robotics-control/robotics-control-09.md",
+        "robotics-control/robotics-control-12.md",
+        "robotics-control/robotics-control-14.md",
+        "robotics-control/robotics-control-15.md"
+      ]
+    },
+    {
+      "id": "bioinformatics::0",
+      "topic": "bioinformatics",
+      "concept": {
+        "mechanism": "duplicate read marking",
+        "object": "a library amplified before sequencing"
+      },
+      "query": "duplicate read marking: what did we conclude about a library amplified before sequencing?",
+      "relevant_paths": [
+        "bioinformatics/bioinformatics-01.md",
+        "bioinformatics/bioinformatics-03.md",
+        "bioinformatics/bioinformatics-04.md",
+        "bioinformatics/bioinformatics-06.md",
+        "bioinformatics/bioinformatics-07.md",
+        "bioinformatics/bioinformatics-13.md",
+        "bioinformatics/bioinformatics-15.md"
+      ]
+    },
+    {
+      "id": "bioinformatics::1",
+      "topic": "bioinformatics",
+      "concept": {
+        "mechanism": "k-mer size selection",
+        "object": "an assembly of a repetitive genome"
+      },
+      "query": "looking for anything on k-mer size selection — the context is an assembly of a repetitive genome",
+      "relevant_paths": [
+        "bioinformatics/bioinformatics-01.md",
+        "bioinformatics/bioinformatics-03.md",
+        "bioinformatics/bioinformatics-04.md",
+        "bioinformatics/bioinformatics-12.md",
+        "bioinformatics/bioinformatics-13.md",
+        "bioinformatics/bioinformatics-15.md"
+      ]
+    },
+    {
+      "id": "bioinformatics::2",
+      "topic": "bioinformatics",
+      "concept": {
+        "mechanism": "coverage depth thresholds",
+        "object": "variant calls in low-coverage regions"
+      },
+      "query": "trying to figure out coverage depth thresholds for variant calls in low-coverage regions — where do I start?",
+      "relevant_paths": [
+        "bioinformatics/bioinformatics-01.md",
+        "bioinformatics/bioinformatics-03.md",
+        "bioinformatics/bioinformatics-04.md",
+        "bioinformatics/bioinformatics-06.md",
+        "bioinformatics/bioinformatics-12.md",
+        "bioinformatics/bioinformatics-15.md"
+      ]
+    },
+    {
+      "id": "bioinformatics::3",
+      "topic": "bioinformatics",
+      "concept": {
+        "mechanism": "gap penalty tuning",
+        "object": "alignments spanning a long insertion"
+      },
+      "query": "alignments spanning a long insertion keeps coming up; is gap penalty tuning the right lever?",
+      "relevant_paths": [
+        "bioinformatics/bioinformatics-03.md",
+        "bioinformatics/bioinformatics-07.md",
+        "bioinformatics/bioinformatics-12.md",
+        "bioinformatics/bioinformatics-13.md",
+        "bioinformatics/bioinformatics-15.md"
+      ]
+    },
+    {
+      "id": "bioinformatics::4",
+      "topic": "bioinformatics",
+      "concept": {
+        "mechanism": "batch effect correction",
+        "object": "samples processed on different runs"
+      },
+      "query": "is there prior thinking here on batch effect correction where samples processed on different runs is the problem?",
+      "relevant_paths": [
+        "bioinformatics/bioinformatics-01.md",
+        "bioinformatics/bioinformatics-03.md",
+        "bioinformatics/bioinformatics-04.md",
+        "bioinformatics/bioinformatics-06.md",
+        "bioinformatics/bioinformatics-12.md",
+        "bioinformatics/bioinformatics-13.md",
+        "bioinformatics/bioinformatics-15.md"
+      ]
+    },
+    {
+      "id": "bioinformatics::5",
+      "topic": "bioinformatics",
+      "concept": {
+        "mechanism": "reference bias mitigation",
+        "object": "reads carrying non-reference alleles"
+      },
+      "query": "reads carrying non-reference alleles keeps coming up; is reference bias mitigation the right lever?",
+      "relevant_paths": [
+        "bioinformatics/bioinformatics-03.md",
+        "bioinformatics/bioinformatics-04.md",
+        "bioinformatics/bioinformatics-06.md",
+        "bioinformatics/bioinformatics-12.md",
+        "bioinformatics/bioinformatics-13.md"
+      ]
+    }
+  ]
+}

@@ -8,6 +8,13 @@
     "index": "node src/indexer.js",
     "retrieve": "node src/retrieve.js",
     "mcp": "node mcp-server/index.js",
+    "extract-transcripts": "node scripts/transcripts/extract.js --all",
+    "retitle": "node scripts/retitle.js",
+    "distill": "node scripts/transcripts/distill.js",
+    "eval": "node eval/run.js",
+    "eval:generate": "node eval/generate-vault.js",
+    "eval:index": "node eval/index-vault.js",
+    "eval:test": "node --test eval/metrics.test.js",
     "ui:api": "node ui/server.js",
     "ui:dev": "vite --config ui/vite.config.js"
   },

@@ -27,13 +27,14 @@ export default function SidePanel({
       <button className="close-btn" onClick={onClose} title="Close">
         ×
       </button>
-      <h2>{node.name}</h2>
+      <h2>{node.title || node.name}</h2>
       <span
         className="type-badge"
         style={{ background: typeColor(node.type || "untyped") }}
       >
         {node.type || "untyped"}
       </span>
+      {node.date && <span className="date-badge">{node.date}</span>}
 
       {searchInfo && (
         <div className="status-msg" style={{ marginBottom: 10 }}>
@@ -48,6 +49,13 @@ export default function SidePanel({
       <div className="field-label">Description</div>
       <div className="description">
         {node.description || <em>(none)</em>}
+      </div>
+
+      {/* The wikilink key, shown because it is what [[links]] must match — it is
+          the note's identity, whereas the heading above is only a display label. */}
+      <div className="field-label">Wikilink name</div>
+      <div className="description">
+        <code>{node.name}</code>
       </div>
 
       <div className="field-label">Path</div>
@@ -75,7 +83,7 @@ export default function SidePanel({
         {neighbors.length ? (
           neighbors.map((n) => (
             <li key={n.id} onClick={() => onSelectNeighbor(n.id)}>
-              {n.name}
+              {n.title || n.name}
             </li>
           ))
         ) : (

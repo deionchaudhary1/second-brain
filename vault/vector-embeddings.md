@@ -1,5 +1,7 @@
 ---
 name: vector-embeddings
+title: "Text Embedding Vectors"
+date: "2026-07-06"
 description: Dense numeric representations of text used for similarity comparison.
 type: concept
 tags: [embeddings]
