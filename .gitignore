@@ -8,3 +8,7 @@ dist/
 .claude/
 .staging/
 data/transcript-manifest.json
+
+# Planning docs / execution summaries (local only)
+plans/
+changes/
