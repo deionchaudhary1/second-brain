@@ -9,6 +9,11 @@ its context window.
 Exposed to [Claude Code](https://claude.com/claude-code) as an MCP tool server, with a React
 force-graph UI for visually inspecting the memory graph and debugging retrieval quality.
 
+![Second Brain graph explorer running a search on the synthetic demo vault](docs/screenshot.png)
+
+[Try the synthetic demo](docs/DEMO.md) to explore the graph, inspect a note, and run a search
+in a disposable project copy.
+
 ## Why graph-expanded retrieval
 
 Pure vector search returns notes that are semantically similar to the query — but a note's
@@ -77,37 +82,48 @@ vault/*.md ──indexer──► data/index.db (SQLite + sqlite-vec)
 
 ## Quick start
 
-Requires [Ollama](https://ollama.com) running locally with `nomic-embed-text` pulled:
+Use Node.js 22 with npm and [Ollama](https://ollama.com). From the project directory, install
+the locked dependencies:
+
+```bash
+npm ci
+```
+
+Start Ollama if it is not already running. If you start it with `ollama serve`, leave that
+terminal open. Pull the embedding model and then index and query the vault:
 
 ```bash
 ollama pull nomic-embed-text
-ollama serve   # if not already running
+npm run index
+npm run retrieve -- "How does graph expansion work?"
 ```
 
-Then:
+The indexer reads `vault/` recursively and writes `data/index.db`. The CLI prints JSON with
+each result's note text, seed status, and hop distance. Use the [synthetic demo](docs/DEMO.md)
+to run these commands against a small, reproducible set of sample notes.
 
-```bash
-npm install
-
-npm run index               # index vault/ into data/index.db
-npm run retrieve "your query here"   # CLI retrieval, prints JSON
-
-npm run mcp                 # start the MCP server (stdio) — for Claude Code / other MCP clients
-```
-
-To browse the graph visually:
+To browse the graph, start the API and frontend in separate terminals:
 
 ```bash
 npm run ui:api    # debug API on :3001
-npm run ui:dev     # Vite dev server (separate terminal)
+npm run ui:dev    # Vite dev server, usually on :5173
 ```
+
+Open the URL printed by Vite. Select a node to read its linked note or enter a query to
+highlight the seed matches and expanded neighbors.
 
 ### Using it as an MCP tool
 
-Add the server to your MCP client config (e.g. Claude Code) pointing at
-`mcp-server/index.js`. It exposes one tool, `search_memory(query, k?)`, which returns the
-retrieved subgraph as Markdown-formatted text with each note labeled by its hop distance from
-the nearest seed match.
+After indexing, register the stdio server from the project directory. See the
+[Claude Code MCP documentation](https://code.claude.com/docs/en/mcp) for registration options.
+
+```bash
+claude mcp add --transport stdio second-brain -- node "$PWD/mcp-server/index.js"
+```
+
+Other MCP clients can launch the same entry point with `node` and the absolute script path.
+The `search_memory` tool takes a string `query` and an optional seed count `k`. It returns
+Markdown with each note labeled as a seed match or by its hop distance from the nearest seed.
 
 ## Adding notes
 
@@ -228,8 +244,8 @@ Raw per-query results are written to `eval/results/` and never overwritten.
   ever indexing untrusted or externally-synced notes.
 - **Vault names must be unique** for wikilink resolution to work correctly; see `REVIEW.md`
   for known edge cases (duplicate names, case-sensitivity) around this.
-- See `REVIEW.md` for the full list of known issues, ranked by severity — most notably a
-  content-hash ordering bug that can strand stale embeddings after a failed indexing run.
+- See [the code review](REVIEW.md) for open issues and resolved findings, including case-sensitive
+  links, missing timeouts on embedding requests, and the indexing retry fix.
 
 ## Project layout
 

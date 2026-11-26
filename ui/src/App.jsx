@@ -47,6 +47,7 @@ export default function App() {
 
   const [paneRef, size] = useSize();
   const fgRef = useRef(null);
+  const hasFitGraph = useRef(false);
 
   // Load nodes + edges once on mount.
   useEffect(() => {
@@ -242,6 +243,17 @@ export default function App() {
 
   // ---- Actions -------------------------------------------------------------
 
+  const fitInitialGraph = useCallback(() => {
+    const graph = fgRef.current;
+    if (hasFitGraph.current || !nodes.length || !graph) return;
+
+    const padding = Math.min(72, size.width / 4, size.height / 4);
+    graph.zoomToFit(0, padding);
+    // A sparse vault can otherwise fill the viewport with a single node.
+    if (graph.zoom() > 4) graph.zoom(4);
+    hasFitGraph.current = true;
+  }, [nodes.length, size.width, size.height]);
+
   const handleNodeClick = useCallback((node) => {
     setSelectedId((cur) => (cur === node.id ? null : node.id));
   }, []);
@@ -329,6 +341,7 @@ export default function App() {
             linkDirectionalParticles={0}
             onNodeClick={handleNodeClick}
             onBackgroundClick={handleBackgroundClick}
+            onEngineStop={fitInitialGraph}
             cooldownTicks={120}
           />
         )}
